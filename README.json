@@ -18,10 +18,10 @@
                 "language": "HTML",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-06T20:27:13Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "nasa-jpl",
                 "repo": "open-source-rover",
-                "stars": 9810,
+                "stars": 9812,
                 "topics": [
                   "diy",
                   "hardware",
@@ -83,7 +83,7 @@
                 "open_issues": 32,
                 "owner": "ob-f",
                 "repo": "OpenBot",
-                "stars": 3768,
+                "stars": 3785,
                 "topics": [
                   "android",
                   "arduino",
@@ -114,7 +114,7 @@
                 "open_issues": 140,
                 "owner": "autorope",
                 "repo": "donkeycar",
-                "stars": 3553,
+                "stars": 3555,
                 "topics": [
                   "cv2",
                   "donkeycar",
@@ -145,7 +145,7 @@
                 "open_issues": 14,
                 "owner": "SIGRobotics-UIUC",
                 "repo": "LeKiwi",
-                "stars": 1529,
+                "stars": 1530,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:27.282Z"
@@ -387,7 +387,7 @@
                 "open_issues": 93,
                 "owner": "TheRobotStudio",
                 "repo": "SO-ARM100",
-                "stars": 8254,
+                "stars": 8259,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:27.282Z"
@@ -408,7 +408,7 @@
                 "open_issues": 0,
                 "owner": "Source-Robotics",
                 "repo": "Faze4-Robotic-arm",
-                "stars": 928,
+                "stars": 929,
                 "topics": [
                   "3d-printed",
                   "6-dof",
@@ -521,7 +521,7 @@
                 "open_issues": 19,
                 "owner": "dorianborian",
                 "repo": "sesame-robot",
-                "stars": 5193,
+                "stars": 5197,
                 "topics": [
                   "hardware",
                   "robotics",
@@ -546,7 +546,7 @@
                 "open_issues": 11,
                 "owner": "Nate711",
                 "repo": "StanfordDoggoProject",
-                "stars": 2580,
+                "stars": 2581,
                 "topics": [
                   "cad",
                   "direct-drive",
@@ -621,10 +621,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-01-31T10:28:29Z",
-                "open_issues": 32,
+                "open_issues": 33,
                 "owner": "apirrone",
                 "repo": "Open_Duck_Mini",
-                "stars": 4806,
+                "stars": 4813,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:27.282Z"
@@ -645,7 +645,7 @@
                 "open_issues": 4,
                 "owner": "poppy-project",
                 "repo": "poppy-humanoid",
-                "stars": 1110,
+                "stars": 1111,
                 "topics": [
                   "poppy",
                   "robot",
@@ -681,7 +681,7 @@
             "open_issues": 17,
             "owner": "Rhoban",
             "repo": "bam",
-            "stars": 637,
+            "stars": 641,
             "topics": [
               "actuator",
               "friction",
@@ -716,7 +716,7 @@
             "open_issues": 1093,
             "owner": "nasa",
             "repo": "openmct",
-            "stars": 13234,
+            "stars": 13235,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:27.282Z"
@@ -743,7 +743,7 @@
             "open_issues": 3,
             "owner": "maxvfischer",
             "repo": "DIY-CNC-machine",
-            "stars": 2061,
+            "stars": 2064,
             "topics": [
               "cnc",
               "cnc-machine",
@@ -820,7 +820,7 @@
             "open_issues": 599,
             "owner": "facebookresearch",
             "repo": "segment-anything",
-            "stars": 55195,
+            "stars": 55203,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:27.282Z"
@@ -841,7 +841,7 @@
             "open_issues": 360,
             "owner": "CMU-Perceptual-Computing-Lab",
             "repo": "openpose",
-            "stars": 34621,
+            "stars": 34622,
             "topics": [
               "caffe",
               "computer-vision",
@@ -879,11 +879,11 @@
             "id": 748713144,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T18:59:30Z",
-            "open_issues": 1067,
+            "last_commit": "2026-11-30T03:34:07Z",
+            "open_issues": 1076,
             "owner": "huggingface",
             "repo": "lerobot",
-            "stars": 29140,
+            "stars": 29160,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:27.282Z"
@@ -900,11 +900,11 @@
             "id": 299832860,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T19:37:13Z",
-            "open_issues": 233,
+            "last_commit": "2026-11-30T02:41:17Z",
+            "open_issues": 235,
             "owner": "livekit",
             "repo": "livekit",
-            "stars": 22436,
+            "stars": 22444,
             "topics": [
               "golang",
               "media-server",
@@ -930,10 +930,10 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-11-14T06:53:08Z",
-            "open_issues": 1384,
+            "open_issues": 1385,
             "owner": "isl-org",
             "repo": "Open3D",
-            "stars": 14263,
+            "stars": 14267,
             "topics": [
               "3d",
               "3d-perception",
@@ -971,11 +971,11 @@
             "id": 479289739,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T08:21:24Z",
-            "open_issues": 1246,
+            "last_commit": "2026-11-29T19:40:30Z",
+            "open_issues": 1247,
             "owner": "rerun-io",
             "repo": "rerun",
-            "stars": 11880,
+            "stars": 11886,
             "topics": [
               "computer-vision",
               "cpp",
@@ -1000,11 +1000,11 @@
             "id": 15667250,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T02:21:15Z",
+            "last_commit": "2026-11-30T00:16:13Z",
             "open_issues": 45,
             "owner": "ceres-solver",
             "repo": "ceres-solver",
-            "stars": 4615,
+            "stars": 4618,
             "topics": [
               "bfgs",
               "bundle-adjustment",
@@ -1036,8 +1036,8 @@
             "id": 24897645,
             "language": "C++",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-26T12:00:21Z",
-            "open_issues": 105,
+            "last_commit": "2026-11-30T00:27:59Z",
+            "open_issues": 106,
             "owner": "stack-of-tasks",
             "repo": "pinocchio",
             "stars": 3893,
@@ -1075,11 +1075,11 @@
             "id": 86362856,
             "language": "Jupyter Notebook",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T18:24:53Z",
-            "open_issues": 21,
+            "last_commit": "2026-11-29T23:59:43Z",
+            "open_issues": 24,
             "owner": "borglab",
             "repo": "gtsam",
-            "stars": 3809,
+            "stars": 3810,
             "topics": [
               "estimation",
               "perception",
@@ -1102,10 +1102,10 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-28T12:59:51Z",
-            "open_issues": 63,
+            "open_issues": 66,
             "owner": "petercorke",
             "repo": "robotics-toolbox-python",
-            "stars": 3605,
+            "stars": 3606,
             "topics": [
               "dynamics",
               "hessian",
@@ -1136,7 +1136,7 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-11-06T20:06:41Z",
-            "open_issues": 105,
+            "open_issues": 106,
             "owner": "ompl",
             "repo": "ompl",
             "stars": 2212,
@@ -1345,7 +1345,7 @@
                 "open_issues": 241,
                 "owner": "cartographer-project",
                 "repo": "cartographer",
-                "stars": 8023,
+                "stars": 8022,
                 "topics": [
                   "localization",
                   "mapping",
@@ -1372,7 +1372,7 @@
                 "open_issues": 187,
                 "owner": "TixiaoShan",
                 "repo": "LIO-SAM",
-                "stars": 4989,
+                "stars": 4990,
                 "topics": [
                   "3d-mapping",
                   "lidar-inertial",
@@ -1404,7 +1404,7 @@
                 "open_issues": 45,
                 "owner": "SteveMacenski",
                 "repo": "slam_toolbox",
-                "stars": 2737,
+                "stars": 2738,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:27.282Z"
@@ -1540,7 +1540,7 @@
             "open_issues": 781,
             "owner": "microsoft",
             "repo": "AirSim",
-            "stars": 18639,
+            "stars": 18641,
             "topics": [
               "ai",
               "airsim",
@@ -1596,7 +1596,7 @@
             "id": 22798093,
             "language": "C++",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-26T19:20:40Z",
+            "last_commit": "2026-11-29T21:49:32Z",
             "open_issues": 3,
             "owner": "MRPT",
             "repo": "mvsim",
@@ -1660,11 +1660,11 @@
             "id": 460615268,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T23:40:12Z",
-            "open_issues": 118,
+            "last_commit": "2026-11-29T23:41:23Z",
+            "open_issues": 130,
             "owner": "dora-rs",
             "repo": "dora",
-            "stars": 4112,
+            "stars": 4113,
             "topics": [
               "dataflow",
               "embodied-ai",
@@ -1687,8 +1687,8 @@
             "id": 290790298,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T03:26:49Z",
-            "open_issues": 39,
+            "last_commit": "2026-11-29T22:22:33Z",
+            "open_issues": 36,
             "owner": "copper-project",
             "repo": "copper-rs",
             "stars": 1559,
@@ -1759,10 +1759,10 @@
                 "language": "C++",
                 "license": "MPL-2.0",
                 "last_commit": "2026-11-28T21:32:22Z",
-                "open_issues": 15,
+                "open_issues": 19,
                 "owner": "PlotJuggler",
                 "repo": "PlotJuggler",
-                "stars": 6350,
+                "stars": 6352,
                 "topics": [
                   "chart",
                   "csv",
@@ -1797,7 +1797,7 @@
                 "open_issues": 24,
                 "owner": "BehaviorTree",
                 "repo": "BehaviorTree.CPP",
-                "stars": 4321,
+                "stars": 4322,
                 "topics": [
                   "ai",
                   "behaviortree",
@@ -1868,7 +1868,7 @@
                 "open_issues": 6,
                 "owner": "robomechanics",
                 "repo": "quad-sdk",
-                "stars": 975,
+                "stars": 976,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:27.282Z"
@@ -1995,7 +1995,7 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-19T02:18:24Z",
-                "open_issues": 45,
+                "open_issues": 46,
                 "owner": "manankharwar",
                 "repo": "fusioncore",
                 "stars": 387,
@@ -2064,8 +2064,8 @@
                 "id": 1098436077,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T21:35:33Z",
-                "open_issues": 112,
+                "last_commit": "2026-11-29T21:14:12Z",
+                "open_issues": 116,
                 "owner": "selfpatch",
                 "repo": "ros2_medkit",
                 "stars": 291,
@@ -2100,7 +2100,7 @@
                 "id": 759907244,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T02:53:42Z",
+                "last_commit": "2026-11-30T01:49:49Z",
                 "open_issues": 3,
                 "owner": "ForzaETH",
                 "repo": "race_stack",
@@ -2275,8 +2275,8 @@
                 "id": 8788861,
                 "language": "TypeScript",
                 "license": null,
-                "last_commit": "2026-11-23T07:37:26Z",
-                "open_issues": 29,
+                "last_commit": "2026-11-30T04:03:08Z",
+                "open_issues": 32,
                 "owner": "RobotWebTools",
                 "repo": "roslibjs",
                 "stars": 833,
@@ -2442,7 +2442,7 @@
             "open_issues": 107,
             "owner": "AtsushiSakai",
             "repo": "PythonRobotics",
-            "stars": 30993,
+            "stars": 30997,
             "topics": [
               "algorithm",
               "animation",
@@ -2480,7 +2480,7 @@
             "open_issues": 146,
             "owner": "rlabbe",
             "repo": "Kalman-and-Bayesian-Filters-in-Python",
-            "stars": 19513,
+            "stars": 19516,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:27.282Z"
@@ -2501,7 +2501,7 @@
             "open_issues": 1,
             "owner": "instillai",
             "repo": "machine-learning-course",
-            "stars": 7042,
+            "stars": 7043,
             "topics": [
               "algorithms",
               "artificial-intelligence",
@@ -2528,7 +2528,7 @@
             "open_issues": 1,
             "owner": "michiganrobotics",
             "repo": "rob501",
-            "stars": 3073,
+            "stars": 3074,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:27.282Z"
@@ -2800,7 +2800,7 @@
             "open_issues": 23,
             "owner": "knmcguire",
             "repo": "best-of-robot-simulators",
-            "stars": 1508,
+            "stars": 1509,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:27.282Z"
@@ -2838,7 +2838,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:43:05.912Z",
+    "last_updated": "2026-11-30T04:11:35.169Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of projects that were or will be featured in Weekly Robotics newsletter",
@@ -2847,7 +2847,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-05-31T20:20:18Z",
-      "open_issues": 15,
+      "open_issues": 17,
       "owner": "msadowski",
       "repo": "awesome-weekly-robotics",
       "stars": 1093,
